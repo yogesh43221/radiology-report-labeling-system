@@ -1,0 +1,30 @@
+/* src/index.css */
+/* Purpose: Main CSS file for global styles and Tailwind directives. */
+/* Removed #commentInputReact styles as they are now Tailwind classes. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Inter', sans-serif;
+    overscroll-behavior: none; /* Prevents pull-to-refresh issues on some mobile browsers */
+    @apply bg-slate-100 text-slate-800 antialiased;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; /* slate-300 */
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; /* slate-500 */
+}
